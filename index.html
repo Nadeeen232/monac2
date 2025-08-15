@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Monac Education Platform</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- start navbar -->
+    <nav>
+      <!-- navigatior -->
+      <ul class="nav_left">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#Blog">Blog</a></li>
+        <li><a href="#Course">Course</a></li>
+      </ul>
+      <!-- logo -->
+      <div class="logo">
+        <!-- <img src="" alt="Monac logo " /> -->
+        <span>Ⓜ️ MONAC</span>
+      </div>
+      <!-- buttons -->
+      <div class="nav_right">
+        <a class="login" href="#login">Login</a>
+        <a class="signup" href="#sign up">Sign up</a>
+        <button id="theme-toggle" onclick="toggleTheme()" >
+       <svg id="theme-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-moon">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+       </svg>
+       </button>
+      </div>
+    </nav>
+    <!--end navbar -->
+    <!-- start header -->
+    <header>
+      <!-- upper content -->
+      <h2>
+        Improve your<br />
+        <span class="skills-box">Skills</span> Faster
+      </h2>
+      <!-- enrollement -->
+      <div class="enrollement">
+        <p class="spedd">
+          Speed Up The Skill Acquisition Process By<br />Finding Unlimited
+          Courses That Matches<br />
+          Your Niche.
+        </p>
+        <a class="enroll" href="#enroll"
+          >Enroll now <span class="arrow-icon">&#8599;</span></a >
+        <div class="customize-button" id="customizeBtn">
+        <i class="fas fa-cog icon"></i>
+        <span class="text">Customize</span>
+        </div>
+        <div class="customize-theme" id="customizeThemePanel">
+        <div class="card-header">
+            <h2>Customize theme</h2>
+            <i class="fas fa-times close-icon" id="closeIcon"></i>
+        </div>
+
+        <!-- Colors section -->
+        <div class="colors">
+            <h3>🎨 Colors</h3>
+             <div class="color-options">
+                <div>
+                    <h4>Primary</h4>
+                    <input type="color" value="#d85151">
+                </div>
+                <div id="sucess">
+                    <h4>Success</h4>
+                    <input type="color" value="#33b361">
+                </div>
+             </div>
+         </div>
+      </div>
+      <!-- img -->
+    </header>
+    <!-- end header -->
+    <!-- start main -->
+    <!-- enrollment -->
+    <div class="ll">
+      <img class="imglearn" src="learn.png" alt="Learning Online" />
+    </div>
+    <main>
+      <section>
+        <div class="stats-section">
+          <div class="stat-item">
+            <div class="stat-number">4.5</div>
+            <div class="stat-label">80K Reviews</div>
+          </div>
+          <div class="separator"></div>
+          <div class="stat-item">
+            <div class="stat-number">30M</div>
+            <div class="stat-label">Enrollments</div>
+          </div>
+          <div class="separator"></div>
+          <div class="stat-item">
+            <div class="stat-number">2M+</div>
+            <div class="stat-label">Learners</div>
+          </div>
+          <div class="separator"></div>
+          <div class="stat-item">
+            <div class="stat-number">1k+</div>
+            <div class="stat-label">Popular Courses</div>
+          </div>
+        </div>
+      </section>
+      <!-- online education -->
+      <section class="education_section">
+        <div class="eduction_img">
+          <img src="onlineeducation.png" alt="online education" width="500px" />
+        </div>
+
+        <div class="education_content">
+          <h2>
+            We Provide<br /><span class="smart_box">Smart </span> Online<br />
+            Education
+          </h2>
+          <p>
+            Our Courses Come With Assigned Projects,<br />
+            Direct Interactions With Mentors, Relevant <br />Resources, And
+            Tools That Help You Dive<br />
+            Into In-Depth Learning From Anywhere.
+          </p>
+        </div>
+      </section>
+
+      <!-- start features section -->
+      <section class="feature_section">
+        <div class="feature_container">
+          <div class="maincard">
+            
+            <h2>Our <i><span class="feature_color">Features</span></i> <br>Special For You</h2>
+            <a href="#features" class="seeall_btn">See All Features<span class="arrow-icontwo">&#8599;</span></a>
+          </div>
+       
+          
+            
+
+          <div class="feature_grid">
+            <!-- Feature Card 1: Get Certificate -->
+            <div class="feature_card">
+              <div class="feature_icon">
+                      <!-- SVG for Certificate Icon -->
+                 <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                   <path d="M12 15L15 12L12 9" stroke="#F9C265" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                   <path d="M18 2H6C4.89543 2 4 2.89543 4 4V20C4 21.1046 4.89543 22 6 22H18C19.1046 22 20 21.1046 20 20V4C20 2.89543 19.1046 2 18 2Z" stroke="#F9C265" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                   <path d="M8 6H16" stroke="#F9C265" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                   <path d="M8 18H16" stroke="#F9C265" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+              </div>
+              
+                <h4>Get Certificate</h4>
+                <p>Add Value To Your Certificates And<br> Increase Your Chances Of Getting <br>Hired In Your Dream Job.</p>
+            </div>
+
+            <!-- Feature Card 2: Amazing Instructor -->
+            <div class="feature_card">
+              <div class="feature_icon">
+                    <!-- SVG for Instructor Icon (Monitor with code) -->
+                 <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                   <path d="M17 18H7C5.89543 18 5 17.1046 5 16V6C5 4.89543 5.89543 4 7 4H17C18.1046 4 19 4.89543 19 6V16C19 17.1046 18.1046 18 17 18Z" stroke="#F9C265" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                   <path d="M12 22V18" stroke="#F9C265" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                   <path d="M9 22H15" stroke="#F9C265" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                   <path d="M8 10L16 10" stroke="#F9C265" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                   <path d="M8 14L12 14" stroke="#F9C265" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                 </svg>
+              </div>
+                <h4>Amazing Instructor</h4>
+                <p>Our Amazing Instructors Bring<br> Experience, Knowledge And Fun<br> On The Table</p>
+            </div>
+
+            <!-- Feature Card 3: Life Time Support -->
+            <div class="feature_card">
+                <div class="feature_icon">
+                    <!-- SVG for Support Icon (Person with headset) -->
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2C8.68629 2 6 4.68629 6 8V12C6 15.3137 8.68629 18 12 18C15.3137 18 18 15.3137 18 12V8C18 4.68629 15.3137 2 12 2Z" stroke="#F9C265" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M2 12C2 15.3137 4.68629 18 8 18V22H16V18C19.3137 18 22 15.3137 22 12" stroke="#F9C265" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <h4>Life Time Support</h4>
+                <p>You Will Have Life Times Access<br> Of The Courses & Resources. Also<br> Contacting Instructors Any Time!</p>
+            </div>
+
+            <!-- Feature Card 4: Video Lesson -->
+            <div class="feature_card">
+                <div class="feature_icon">
+                    <!-- SVG for Video Lesson Icon (Play button in screen) -->
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M17 18H7C5.89543 18 5 17.1046 5 16V6C5 4.89543 5.89543 4 7 4H17C18.1046 4 19 4.89543 19 6V16C19 17.1046 18.1046 18 17 18Z" stroke="#F9C265" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M10 8L15 12L10 16V8Z" stroke="#F9C265" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <h4>Video Lesson</h4>
+                <p>Recorded Version Of Lectures<br> From Professional Instructions<br> To Boost Your Growth.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- end features -->
+      <!-- start popular courses -->
+      <section class="popular_courses">
+        <h2 class="title">Popular <span class="courses_box">Courses</span></h2>
+        <!-- 1st card -->
+        <div class="popular_courses_cards">
+          <div class="course_card">
+            <div class="course_img">
+              <img src="card1.png" alt="English grammer courses" width="350px" />
+            </div>
+            <div class="course_details">
+              <div class="course_tp">
+               <span class="rating">⭐ 4.9 (430 Review)</span>
+               <span class="duration">🕒 02:33:55</span>
+              </div>
+              <h3>Learn English: Beginning <br>Grammer</h3>
+              <a href="#course" class="course_btn">View Course</a>
+            </div>
+          </div>
+          
+          <!-- 2nd card -->
+          <div class="course_card">
+            <div class="course_img">
+              <img src="card2.png" alt="English grammer courses"width="350px" />
+            </div>
+            <div class="course_details">
+              <div class="course_tp">
+               <span class="rating">⭐ 4.9 (430 Review)</span>
+               <span class="duration">🕒 02:33:55</span>
+              </div>
+              <h3>Learn English: Intermidiate<br> Grammer</h3>
+              <a href="#course" class="course_btntwo">View Course</a>
+            </div>
+          </div>       
+          
+          <!-- 3RD CARD -->
+          <div class="course_card">
+            <div class="course_img">
+              <img src="card3.png" alt="English grammer courses" width="350px" />
+            </div>
+            <div class="course_details">
+              <div class="course_tp">
+               <span class="rating">⭐ 4.9 (430 Review)</span>
+               <span class="duration">🕒 02:33:55</span>
+              </div>
+              <h3>Learn English: Advanced<br> Grammer</h3>
+              <a href="#course" class="course_btn">View Course</a>
+            </div>
+          </div>              
+        </div>
+      </section> 
+      <!-- end popular courses -->
+
+      <!-- start easy learning  -->
+  <div class="learning_container">
+      <section class="learning_section" >
+        <div class="learning_details">
+          <h2>It's Easy To Start<br><span class="learning_box">Learning</span></h2>
+          <p>Our Signin Process Let You Start Your Learning Journey<br> Without Much Hassle. Our Aim Is To Create A Great Learning<br> Experience For You.</p>
+          <div class="learning_list">
+            <p><span class="check_icon">&#x2713;</span>create account</p>
+            <p><span class="check_icon">&#x2713;</span>purchase lessons</p>
+            <p><span class="check_icon">&#x2713;</span>start learning</p>
+          </div>
+        </div>
+        <!-- img in easy learning section -->
+         <div class="learning_img">
+          <img src="easy.png" alt="education"  />
+         </div>
+       </section>
+        <!-- end easy learning  -->
+        <!-- start ready section -->
+        <section class="two_sections">
+         <section class="ready_section">
+          <div class="yellow_card">
+            <div class="ready_img">
+              <img src="ready.png" alt="ready_img" width="450px"/>
+            </div>
+            <div class="ready_details">
+              <h3>Get <span class="ready_title">Ready</span> To Started</h3>
+              <p>After A Good Dinner One Can Forgive Anybody,<br>Even One's Own Relations</p>
+              <a href="#order">Order Now <span class="arrow_iconthree">&#8599;</span></a>
+            </div>
+          </div>
+         </section>
+               <!-- end ready section -->
+              <!-- start apllications section -->
+        
+          <section class="app_section">
+            <h2>Try Learning Free<br> On<span class="app"> Mobile App</span></h2>
+            <div class="app_btns"> 
+              <div class="google_btn">
+                <a href="#google play" class="google"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M389.6 298.3L168.9 77L449.7 238.2L389.6 298.3zM111.3 64C98.3 70.8 89.6 83.2 89.6 99.3L89.6 540.6C89.6 556.7 98.3 569.1 111.3 575.9L367.9 319.9L111.3 64zM536.5 289.6L477.6 255.5L411.9 320L477.6 384.5L537.7 350.4C555.7 336.1 555.7 303.9 536.5 289.6zM168.9 563L449.7 401.8L389.6 341.7L168.9 563z"/></svg>Google Play</a>
+              </div>  
+              <div class="apple_btn">
+                <a href="app store" class="apple"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M447.1 332.7C446.9 296 463.5 268.3 497.1 247.9C478.3 221 449.9 206.2 412.4 203.3C376.9 200.5 338.1 224 323.9 224C308.9 224 274.5 204.3 247.5 204.3C191.7 205.2 132.4 248.8 132.4 337.5C132.4 363.7 137.2 390.8 146.8 418.7C159.6 455.4 205.8 545.4 254 543.9C279.2 543.3 297 526 329.8 526C361.6 526 378.1 543.9 406.2 543.9C454.8 543.2 496.6 461.4 508.8 424.6C443.6 393.9 447.1 334.6 447.1 332.7zM390.5 168.5C417.8 136.1 415.3 106.6 414.5 96C390.4 97.4 362.5 112.4 346.6 130.9C329.1 150.7 318.8 175.2 321 202.8C347.1 204.8 370.9 191.4 390.5 168.5z"/></svg>App Store</a>
+              </div>
+            
+            </div>
+          </section>
+        </section>
+      </section>
+      <section class="end">
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h4>MONAC</h4>
+                    <p>
+                        Speed up the skill acquisition process by finding unlimited courses that matches your niche.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <div>
+                        <h5>Company</h5>
+                        <ul>
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">Press Kit</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5>Resources</h5>
+                        <ul>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="#">Help Center</a></li>
+                            <li><a href="#">UX Research Guide</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5>Product</h5>
+                        <ul>
+                            <li><a href="#">Pricing</a></li>
+                            <li><a href="#">Enterprise</a></li>
+                            <li><a href="#">Integrate</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Monac Inc. All rights reserved.</p>
+                <p class="last_p">Terms & Privacy Policy</p>
+            </div>
+        </footer>      
+          <!-- end apllications section -->
+        
+       <!-- </main> -->
+       <!-- end main -->
+       </section>
+      <!-- <footer class="footer">
+     </footer>  -->
+    <!-- end footer -->
+  </div>   
+    <script src="script.js"></script>
+
+  </body>
+</html>
